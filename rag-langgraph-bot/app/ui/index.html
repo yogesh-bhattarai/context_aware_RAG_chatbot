@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG LangGraph Bot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤖 RAG LangGraph Bot</h1>
+            <p class="subtitle">Ask questions based on your documents</p>
+        </header>
+
+        <div class="chat-container">
+            <div id="chat-messages" class="chat-messages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        Hello! I'm your RAG assistant. I can answer questions based on your documents. 
+                        Ask me anything!
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-container">
+                <input 
+                    type="text" 
+                    id="chat-input" 
+                    class="chat-input" 
+                    placeholder="Type your message here..."
+                    autocomplete="off"
+                >
+                <button id="send-button" class="send-button">Send</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="clear-button" class="control-button">Clear Chat</button>
+            <button id="ingest-button" class="control-button">Ingest Documents</button>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
+
