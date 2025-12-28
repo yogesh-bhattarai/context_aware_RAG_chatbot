@@ -1,6 +1,3 @@
-"""
-Session store for conversation memory (dict/redis)
-"""
 import os
 from typing import Dict, Optional
 import redis
